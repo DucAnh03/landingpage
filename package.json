@@ -1,0 +1,20 @@
+{
+  "name": "landing-gsap-antd-next",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "antd": "^5.20.7",
+    "@ant-design/icons": "^5.3.7",
+    "gsap": "^3.12.5",
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "sass": "^1.77.8"
+  }
+}
